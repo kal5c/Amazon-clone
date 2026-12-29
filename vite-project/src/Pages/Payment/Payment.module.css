@@ -1,0 +1,80 @@
+.payment__header {
+  background: #eaeded;
+  padding: 20px;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.payment {
+  background: #fff;
+  padding: 20px 40px;
+}
+
+.payment hr {
+  border: 0;
+  border-top: 1px solid #ccc;
+}
+
+.flex {
+  display: flex;
+  gap: 40px;
+  padding: 20px 0;
+}
+
+.flex h3 {
+  flex: 0 0 200px;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.payment__card__container {
+  flex: 1;
+  max-width: 280px;
+}
+
+.payment__price {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.payment__price span {
+  display: flex;
+  gap: 6px;
+}
+
+.payment__price button {
+  background: #febd69;
+  border: 0;
+  border-radius: 4px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.error {
+  display: block;
+  color: red;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+  .payment {
+    padding: 15px;
+  }
+
+  .flex {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .flex h3 {
+    flex: none;
+  }
+}
+
+.payment a img {
+  width: 120px;
+  height: 140px;
+  object-fit: contain;
+}

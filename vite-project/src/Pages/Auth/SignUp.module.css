@@ -1,0 +1,167 @@
+
+.errorMessage {
+  color: #c40000;
+  font-size: 13px;
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+.signInButton:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+
+.authPage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 20px 40px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+/* Amazon Logo */
+.logo {
+  position: relative;
+  display: inline-block;
+  color: #111111;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  margin-bottom: 27px;
+  letter-spacing: -1px;
+}
+
+.logoSmile {
+  position: absolute;
+  width: 34px;
+  height: 9px;
+  left: 50%;
+  bottom: -8px;
+  transform: translateX(-50%);
+  border-bottom: 3px solid #ff9900;
+  border-radius: 0 0 50% 50%;
+}
+
+/* Sign-in Container */
+.authContainer {
+  width: 100%;
+  max-width: 350px;
+  padding: 22px 25px 20px;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+.authContainer h1 {
+  margin: 0 0 17px;
+  color: #111111;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+/* Form */
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.formGroup label {
+  margin-bottom: 5px;
+  color: #111111;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.formGroup input {
+  width: 100%;
+  height: 38px;
+  padding: 7px 9px;
+  border: 1px solid #888c8c;
+  border-radius: 3px;
+  box-sizing: border-box;
+  outline: none;
+  background-color: #ffffff;
+  color: #111111;
+  font-size: 13px;
+  box-shadow: 0 1px 2px rgba(15, 17, 17, 0.15) inset;
+}
+
+.formGroup input:focus {
+  border-color: #007185;
+  box-shadow: 0 0 4px 2px rgba(0, 118, 128, 0.25);
+}
+
+/* Sign In Button */
+.signInButton {
+  width: 100%;
+  height: 38px;
+  margin-top: 5px;
+  border: 1px solid #fcd200;
+  border-radius: 4px;
+  background-color: #ffd814;
+  color: #111111;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.signInButton:hover {
+  background-color: #f7ca00;
+}
+
+/* Terms */
+.terms {
+  margin: 10px 0 14px;
+  color: #111111;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+/* Optional Help Section */
+.helpSection {
+  display: none;
+}
+
+.divider {
+  display: none;
+}
+
+/* Create Account Button */
+.createAccountButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 36px;
+  padding: 8px;
+  box-sizing: border-box;
+  border: 1px solid #d5d9d9;
+  border-radius: 4px;
+  background-color: #f0f2f2;
+  color: #111111;
+  font-size: 13px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.createAccountButton:hover {
+  background-color: #e3e6e6;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .authPage {
+    padding: 20px 15px;
+  }
+
+  .authContainer {
+    max-width: 100%;
+    padding: 22px 20px;
+  }
+}

@@ -1,0 +1,46 @@
+.container {
+  background: #eaeded;
+  padding: 20px;
+  min-height: 80vh;
+}
+
+.orders__container {
+  background: #fff;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 30px;
+}
+
+.orders__container h2 {
+  margin: 0 0 10px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #febd69;
+}
+
+.orders__container hr {
+  border: 0;
+  border-top: 1px solid #ddd;
+  margin: 20px 0 10px;
+}
+
+.orders__container p {
+  margin: 8px 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 10px;
+  }
+
+  .orders__container {
+    padding: 15px;
+  }
+}
+
+.orders__container a img {
+  width: 100px;
+  height: 120px;
+  object-fit: contain;
+}

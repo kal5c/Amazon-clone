@@ -1,0 +1,146 @@
+
+.container {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 25px;
+  background-color: #eaeded;
+  min-height: 80vh;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Main cart section */
+.cart_container {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 25px;
+  min-width: 0;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(15, 17, 17, 0.08);
+}
+
+.cart_container h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #0f1111;
+  margin: 0 0 8px;
+}
+
+.cart_container h3 {
+  font-size: 16px;
+  font-weight: 400;
+  color: #565959;
+  margin: 0 0 15px;
+}
+
+.cart_container hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 15px 0;
+}
+
+.cart_container > p {
+  color: #565959;
+  font-size: 16px;
+  padding: 20px 0;
+}
+
+/* Subtotal section */
+.subtotal {
+  width: 300px;
+  min-width: 260px;
+  background-color: #fff;
+  padding: 22px;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(15, 17, 17, 0.08);
+  box-sizing: border-box;
+}
+
+.subtotal > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.subtotal > div p {
+  font-size: 18px;
+  color: #0f1111;
+  margin: 0;
+}
+
+.subtotal span {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.subtotal input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #007185;
+  cursor: pointer;
+  margin-top: 2px;
+}
+
+.subtotal label {
+  font-size: 13px;
+  color: #0f1111;
+  cursor: pointer;
+}
+
+.subtotal a {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  text-decoration: none;
+  background-color: #ffd814;
+  color: #0f1111;
+  padding: 11px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.subtotal a:hover {
+  background-color: #f7ca00;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .container {
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .subtotal {
+    width: 260px;
+    min-width: 230px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+  .container {
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  .cart_container {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .cart_container h2 {
+    font-size: 23px;
+  }
+
+  .subtotal {
+    width: 100%;
+    min-width: 0;
+  }
+}
